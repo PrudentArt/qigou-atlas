@@ -17,7 +17,7 @@
 | `miniprogram/data/theme-taxonomy.js` | A—Z 学科树（图书馆式） |
 | `miniprogram/data/expo-industry.js` | 展业侧面 20/82 → 学科 themeTags |
 | `miniprogram/data/theme-colors.js` | 色彩 |
-| `miniprogram/data/atlas-catalog.js` | 大类/小类/精确码 DDC 对照 |
+| `scripts/atlas-data/atlas-catalog.js` | 大类/小类/精确码 DDC 对照（构建脚本） |
 
 ## 一句话
 
@@ -597,7 +597,7 @@ DDC 为图书馆对照，**不替代 A—Z 主码**。书柜签开启「DDC」�
 | Z37 | 创意地图 | 003；006 |
 | Z38 | 文明模拟 | 003；006 |
 
-数据源：`miniprogram/data/atlas-catalog.js`（`CATALOG_MAJORS` / `CATALOG_MINORS` / `CATALOG_LEAVES`）。
+数据源：`scripts/atlas-data/atlas-catalog.js`（`CATALOG_MAJORS` / `CATALOG_MINORS` / `CATALOG_LEAVES`）。
 
 ## 打印版式优先级
 
