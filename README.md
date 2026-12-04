@@ -6,12 +6,15 @@
 
 方案说明见 [`docs/ATLAS.md`](docs/ATLAS.md)，印刷色卡见 [`docs/ATLAS.pdf`](docs/ATLAS.pdf)。
 
+书脊标签整页印刷稿：[`docs/Qigou_Atlas_书脊标签_L2_v1.7.0.pdf`](docs/Qigou_Atlas_书脊标签_L2_v1.7.0.pdf)。A4 满版，10 列内容相同；每列 383 个二级标签，末页 23 枚。
+
 ## 目录
 
 | 路径 | 作用 |
 |------|------|
 | `docs/ATLAS-tagger.html` | 打标签与排版打印（含书籍书标） |
 | `docs/ATLAS.md` / `docs/ATLAS.pdf` | 方案说明与色卡 |
+| `docs/Qigou_Atlas_书脊标签_L2_v1.7.0.pdf` | 书脊标签整页印刷稿 |
 | `miniprogram/data/atlas.js` | 八大域、四层、场景面（`ATLAS_VERSION = 1.7.0`） |
 | `miniprogram/data/theme-taxonomy.js` | A—Z 学科树 |
 | `miniprogram/data/theme-colors.js` | 标签色 |
