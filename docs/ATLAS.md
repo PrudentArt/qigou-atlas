@@ -1,6 +1,7 @@
-# Qigou Atlas｜标签与色彩最终方案 v1.7.0
+# Atlas｜标签与色彩最终方案 v1.7.0
 
-> 炁构 Qigou｜创造与行动系统
+> 作者：崔朗珹  
+> 联系：https://github.com/PrudentArt
 > 依据：完整项目书 v2.1.0 §41 · 品牌与命名 · 四层标签结构 · 八大知识域 · 意图计算 · GEMS 导视规范
 > 代码：`atlas.js` · `atlas-print.js` · `expo-industry.js` · `theme-taxonomy.js` · `theme-colors.js`
 > 印刷色卡：`ATLAS.pdf` · 打标签/打印：`ATLAS-tagger.html`

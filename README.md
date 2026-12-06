@@ -1,6 +1,9 @@
-# 炁构 Qigou Atlas 标签体系 v1.7.0
+# Atlas 标签体系 v1.7.0
 
-八大知识域做浏览，383 条精确码做分类，色值与《统一编码与标签溯源查询辞典》CODEDICT v3.4.0 逐条一致。
+作者：崔朗珹  
+联系：https://github.com/PrudentArt
+
+八大知识域做浏览，383 条精确码做分类，色值与 CODEDICT v3.4.0 逐条一致。
 
 **先读 [使用说明](docs/使用说明.md)。** 那里写清了两套容易混在一起的层级、色值怎么用、什么可以打标签、什么不能打。
 
@@ -13,6 +16,6 @@
 | 方案全文与纸型 | [`docs/ATLAS.md`](docs/ATLAS.md)、[`docs/ATLAS.pdf`](docs/ATLAS.pdf) |
 | 383 枚书脊签的整页印刷稿 | [`docs/Qigou_Atlas_书脊标签_L2_v1.7.0.pdf`](docs/Qigou_Atlas_书脊标签_L2_v1.7.0.pdf) |
 
-程序代码采用 [MIT](LICENSE)。`data/atlas-l2.csv` 里的标签名称、译名与色值采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。转载数据时注明：炁构 Qigou Atlas v1.7.0，色值对齐 CODEDICT v3.4.0。
+程序代码采用 [MIT](LICENSE)。`data/atlas-l2.csv` 里的标签名称、译名与色值采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。转载数据时注明：崔朗珹，Atlas v1.7.0，色值对齐 CODEDICT v3.4.0。联系 https://github.com/PrudentArt 。
 
 `scripts/vendor/qrcode-generator.js` 为 Kazuhiko Arase 的二维码库，单独适用 MIT。
