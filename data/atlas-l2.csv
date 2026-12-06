@@ -1,0 +1,384 @@
+﻿domain_code,domain_zh,family_code,family_zh,parent_code,parent_zh,code,name_zh,translation,hex,on,soft,keywords
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A1,哲学与美学原理,A11,形而上学,Metaphysics Science,#1D3686,#FFFFFF,#DBE0F0,形而上学
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A1,哲学与美学原理,A12,认识论 / 人性,Epistemology / Human Nature,#375EFB,#FFFFFF,#DBDFF0,认识论
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A1,哲学与美学原理,A13,伦理学,Ethics Science,#1D33A5,#FFFFFF,#DBDEF0,伦理学
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A1,哲学与美学原理,A14,古典哲学,Classical Philosophy,#5C6EF5,#1D1D1F,#DBDDF0,古典哲学
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A1,哲学与美学原理,A15,东方哲学,Eastern Philosophy,#2D38B4,#FFFFFF,#DCDDEF,东方哲学
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A1,哲学与美学原理,A16,近现代西方哲学,Modern Western Philosophy,#252EF8,#FFFFFF,#DBDCF0,近现代西方哲学
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A1,哲学与美学原理,A17,艺术哲学 / 美学,Philosophy of Art / Aesthetics,#1616A2,#FFFFFF,#DBDBF0,艺术哲学；美学
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A1,哲学与美学原理,A18,超心理学 / 神秘学（哲学交叉）,Parapsychology / Occult (Philosophy Cross),#6965E2,#FFFFFF,#DCDBF0,超心理学；神秘学（哲学交叉）
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A2,心理学与人格,A21,心理学总论,Psychology Science Overview,#755CF5,#1D1D1F,#DEDBF0,心理学总论
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A2,心理学与人格,A22,人格 / 差异,Personality / Individual Differences,#482DB4,#FFFFFF,#E0DCEF,人格；差异
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A2,心理学与人格,A23,发展 / 教育心理,Developmental / Educational Psychology,#5825F8,#FFFFFF,#E0DBF0,发展；教育心理
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A2,心理学与人格,A24,社会心理,Society Psychology,#3D16A2,#FFFFFF,#E1DBF0,社会心理
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A2,心理学与人格,A25,心理治疗与精神分析,Psychotherapy & Psychoanalysis,#8D65E2,#1D1D1F,#E2DBF0,心理治疗与精神分析
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A2,心理学与人格,A26,依恋理论与关系模式,Attachment & Relationship Patterns,#5E0AF5,#FFFFFF,#E2DBF0,依恋理论与关系模式
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A2,心理学与人格,A27,创伤、压力与情绪研究,"Trauma, Stress & Emotion Studies",#471D86,#FFFFFF,#E3DBF0,创伤；压力与情绪研究
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A2,心理学与人格,A28,神经心理与认知行为,Neuropsychology & Cognitive Behavior,#8C37FB,#FFFFFF,#E4DBF0,神经心理与认知行为
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A3,自我成长与生活方法,A31,自我管理 / 习惯,Self-Management / Habits,#6516A2,#FFFFFF,#E7DBF0,自我管理；习惯
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A3,自我成长与生活方法,A32,职业发展 / 效率,Career Development / Productivity,#B265E2,#1D1D1F,#E8DBF0,职业发展；效率
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A3,自我成长与生活方法,A33,个人理财与财富观,Personal Finance & Wealth Views,#A80AF5,#FFFFFF,#E9DBF0,个人理财与财富观
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A3,自我成长与生活方法,A34,沟通与人际,Communication & Interpersonal Skills,#691D86,#FFFFFF,#EADBF0,沟通与人际
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A3,自我成长与生活方法,A35,生活方法论,Life Methodology,#D037FB,#1D1D1F,#ECDBF0,生活方法论
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A3,自我成长与生活方法,A36,节律管理与长期主义,Rhythm Management & Long-termism,#8E1DA5,#FFFFFF,#EDDBF0,节律管理与长期主义
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A4,系统思维与认知模型,A41,系统论 / 复杂性,Systems Theory / Complexity,#821D86,#FFFFFF,#EFDBF0,系统论；复杂性
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A4,系统思维与认知模型,A42,数据 / 统计方法,Data / Statistical Methods,#FB37F9,#1D1D1F,#F0DBF0,数据；统计方法
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A4,系统思维与认知模型,A43,计算机科学与算法,Computer Science & Algorithms,#A51D9D,#FFFFFF,#F0DBEF,计算机科学与算法
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A4,系统思维与认知模型,A44,AI / 机器学习 / AR VR,AI / Machine Learning / AR·VR,#F55CE5,#1D1D1F,#F0DBEE,AI；机器学习；AR；VR
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A4,系统思维与认知模型,A45,知识图谱 / 信息组织,Knowledge Graphs / Information Organization,#B42DA0,#FFFFFF,#EFDCED,知识图谱；信息组织
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A4,系统思维与认知模型,A46,元认知与学习方法,Metacognition & Learning Methods,#F825D0,#1D1D1F,#F0DBEC,元认知与学习方法
+AT-HUM,心智、哲学与精神,A0,哲学、心理与认知,A4,系统思维与认知模型,A47,决策模型与行为预测,Decision Models & Behavior Prediction,#A21681,#FFFFFF,#F0DBEB,决策模型与行为预测
+AT-HUM,心智、哲学与精神,B0,宗教、精神与信仰,B1,宗教哲学与精神修行,B11,宗教哲学 / 比较宗教,Religion Philosophy / Comparative Religion,#863E1D,#FFFFFF,#F0E2DB,宗教哲学；比较宗教
+AT-HUM,心智、哲学与精神,B0,宗教、精神与信仰,B1,宗教哲学与精神修行,B12,佛教与修行,Buddhism & Practice,#FB8537,#1D1D1F,#F0E3DB,佛教与修行
+AT-HUM,心智、哲学与精神,B0,宗教、精神与信仰,B1,宗教哲学与精神修行,B13,基督教系统,Christian Systems,#A55D1D,#FFFFFF,#F0E5DB,基督教系统
+AT-HUM,心智、哲学与精神,B0,宗教、精神与信仰,B1,宗教哲学与精神修行,B14,亚伯拉罕宗教研究,Abrahamic Religions Studies,#F5B15C,#1D1D1F,#F0E7DB,亚伯拉罕宗教研究
+AT-HUM,心智、哲学与精神,B0,宗教、精神与信仰,B1,宗教哲学与精神修行,B15,东方宗教与民间宗教,Eastern & Folk Religions,#B4822D,#1D1D1F,#EFE8DC,东方宗教与民间宗教
+AT-HUM,心智、哲学与精神,B0,宗教、精神与信仰,B1,宗教哲学与精神修行,B16,灵修、身心灵与伦理修行,"Spiritual Practice, Body-Mind-Spirit & Ethical Cultivation",#F8BC25,#1D1D1F,#F0EADB,灵修；身心灵与伦理修行
+AT-HUM,心智、哲学与精神,B0,宗教、精神与信仰,B1,宗教哲学与精神修行,B17,超心理学 / 神秘学（宗教交叉）,Parapsychology / Occult (Religion Cross),#A28516,#1D1D1F,#F0ECDB,超心理学；神秘学（宗教交叉）
+AT-HUM,心智、哲学与精神,B0,宗教、精神与信仰,B1,宗教哲学与精神修行,B18,宗教与社会,Religion & Society,#E2D265,#1D1D1F,#F0EDDB,宗教与社会
+AT-HUM,心智、哲学与精神,B0,宗教、精神与信仰,B1,宗教哲学与精神修行,B19,仪式、象征与文明结构,"Ritual, Symbol & Civilizational Structure",#F5E90A,#1D1D1F,#F0EFDB,仪式；象征与文明结构
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C1,社会学与文化人类学,C11,社会学理论,Sociology Theory,#1D8635,#FFFFFF,#DBF0E0,社会学理论
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C1,社会学与文化人类学,C12,社会结构 / 社会问题,Social Structure / Social Issues,#37FB6B,#1D1D1F,#DBF0E1,社会结构；社会问题
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C1,社会学与文化人类学,C13,人类学 / 民族志,Anthropology / Ethnography,#1DA547,#1D1D1F,#DBF0E1,人类学；民族志
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C1,社会学与文化人类学,C14,文化研究与乡土中国,Cultural Studies & Rural China,#5CF591,#1D1D1F,#DBF0E2,文化研究与乡土中国
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C1,社会学与文化人类学,C15,新闻传播概论（交叉）,Intro to Journalism & Communication (Cross),#2DB462,#1D1D1F,#DCEFE3,新闻传播概论（交叉）
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C1,社会学与文化人类学,C16,社会统计与调查年鉴,Social Statistics & Survey Yearbooks,#25F881,#1D1D1F,#DBF0E4,社会统计与调查年鉴
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C1,社会学与文化人类学,C17,青年文化与亚文化,Youth Culture & Subcultures,#16A258,#1D1D1F,#DBF0E5,青年文化与亚文化
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C2,政治、军事与治理,C21,政治学与权力,Political Science & Power,#5CF5B6,#1D1D1F,#DBF0E7,政治学与权力
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C2,政治、军事与治理,C22,公共行政,Public Administration,#2DB481,#1D1D1F,#DCEFE8,公共行政
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C2,政治、军事与治理,C23,军事理论 / 组织,Military Theory / Organization,#25F8B1,#1D1D1F,#DBF0E9,军事理论；组织
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C2,政治、军事与治理,C24,战争史与军装（交叉）,War History & Military Uniforms (Cross),#16A278,#1D1D1F,#DBF0EA,战争史与军装（交叉）
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C2,政治、军事与治理,C25,地缘政治与国际关系,Geopolitics & International Relations,#65E2C0,#1D1D1F,#DBF0EA,地缘政治与国际关系
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C2,政治、军事与治理,C26,国家治理与制度研究,State Governance & Institutional Studies,#0AF5BF,#1D1D1F,#DBF0EB,国家治理与制度研究
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C2,政治、军事与治理,C27,公共安全与安防,Public Security & Security,#1D8672,#1D1D1F,#DBF0EC,公共安全与安防
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C2,政治、军事与治理,C28,应急救援,Emergency Rescue,#37FBDC,#1D1D1F,#DBF0ED,应急救援
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C3,法律与公共规则,C31,法学总论,General Jurisprudence,#16A29C,#1D1D1F,#DBF0EF,法学总论
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C3,法律与公共规则,C32,民 / 商 / 刑 / 行政法,Civil / Commercial / Criminal / Administrative Law,#65E1E2,#1D1D1F,#DBF0F0,民；商；刑；行政法
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C3,法律与公共规则,C33,知识产权与传媒法,Intellectual Property and Media Law,#0AE7F5,#1D1D1F,#DBEFF0,知识产权与传媒法
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C3,法律与公共规则,C34,国际法,International Law,#1D7B86,#FFFFFF,#DBEDF0,国际法
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C3,法律与公共规则,C35,平台治理与数字规则,Platform Governance and Digital Regulation,#37DCFB,#1D1D1F,#DBEDF0,平台治理与数字规则
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C3,法律与公共规则,C36,隐私、数据与伦理,"Privacy, Data, and Ethics",#1D89A5,#1D1D1F,#DBECF0,隐私；数据与伦理
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C4,教育、家庭与实践技能,C41,教育与培训实务,Education and Training Practice,#1D6486,#FFFFFF,#DBE9F0,教育与培训实务
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C4,教育、家庭与实践技能,C42,家政与家庭管理,Domestic Science and Family Management,#37B1FB,#1D1D1F,#DBE8F0,家政与家庭管理
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C4,教育、家庭与实践技能,C43,手工 / DIY / 园艺入门,Crafts / DIY / Gardening Basics,#1D6BA5,#FFFFFF,#DBE7F0,手工；DIY；园艺入门
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C4,教育、家庭与实践技能,C44,工具与参考,Tools and Reference,#5CACF5,#1D1D1F,#DBE6F0,工具与参考
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C4,教育、家庭与实践技能,C45,生存技能与公共协作,Survival Skills and Public Cooperation,#2D6DB4,#FFFFFF,#DCE5EF,生存技能与公共协作
+AT-SOC,社会、历史与文明,C0,社会、政治与现实,C4,教育、家庭与实践技能,C46,儿童发展与家庭教育,Child Development and Family Education,#257FF8,#1D1D1F,#DBE4F0,儿童发展与家庭教育
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D1,管理与团队协作,D11,管理学总论,Management Science Overview,#29861D,#FFFFFF,#DEF0DB,管理学总论
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D1,管理与团队协作,D12,组织与领导,Organization and Leadership,#45FB37,#1D1D1F,#DCF0DB,组织与领导
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D1,管理与团队协作,D13,人力资源,Human Resources,#22A51D,#1D1D1F,#DCF0DB,人力资源
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D1,管理与团队协作,D14,项目管理,Project Management,#5CF55C,#1D1D1F,#DBF0DB,项目管理
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D1,管理与团队协作,D15,运营与流程,Operations and Processes,#2DB432,#1D1D1F,#DCEFDC,运营与流程
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D1,管理与团队协作,D16,协会 / 商会 / 社团治理与运营,Association / Chamber / Club Governance and Operations,#25F835,#1D1D1F,#DBF0DC,协会；商会；社团治理与运营
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D1,管理与团队协作,D17,协会章程 / 治理,Association Bylaws / Governance,#16A225,#1D1D1F,#DBF0DD,协会章程；治理
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D1,管理与团队协作,D18,团队协作与沟通技能,Team Collaboration and Communication Skills,#65E277,#1D1D1F,#DBF0DE,团队协作与沟通技能
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D2,战略与创新管理,D21,战略管理,Strategic Management,#5CF584,#1D1D1F,#DBF0E0,战略管理
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D2,战略与创新管理,D22,变革与创新管理,Change and Innovation Management,#2DB459,#1D1D1F,#DCEFE2,变革与创新管理
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D2,战略与创新管理,D23,产业与技术创新,Industry and Technology Innovation,#25F877,#1D1D1F,#DBF0E3,产业与技术创新
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D2,战略与创新管理,D24,知识与数字化转型,Knowledge and Digital Transformation,#16A255,#1D1D1F,#DBF0E4,知识与数字化转型
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D2,战略与创新管理,D25,创作者经济与平台化组织,Creator Economy and Platform Organizations,#65E2A5,#1D1D1F,#DBF0E6,创作者经济与平台化组织
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D3,市场营销与品牌传播,D31,营销管理,Marketing Management,#16A26E,#1D1D1F,#DBF0E8,营销管理
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D3,市场营销与品牌传播,D32,品牌与符号,Brand and Semiotics,#65E2B8,#1D1D1F,#DBF0E9,品牌与符号
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D3,市场营销与品牌传播,D33,广告与整合传播,Advertising and Integrated Communication,#0AF5AE,#1D1D1F,#DBF0EA,广告与整合传播
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D3,市场营销与品牌传播,D34,媒体与内容商业,Media and Content Business,#1D8669,#1D1D1F,#DBF0EA,媒体与内容商业
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D3,市场营销与品牌传播,D35,电子商务,E-commerce,#37FBCC,#1D1D1F,#DBF0EB,电子商务
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D3,市场营销与品牌传播,D36,渠道与直达消费者,Channels and Direct-to-Consumer,#1DA588,#1D1D1F,#DBF0EC,渠道与直达消费者
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D3,市场营销与品牌传播,D37,社群运营与用户增长,Community Operations and User Growth,#5CF5D9,#1D1D1F,#DBF0EC,社群运营与用户增长
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D3,市场营销与品牌传播,D38,连锁与特许经营,Chain Stores and Franchising,#2DB4A0,#1D1D1F,#DCEFEC,连锁与特许经营
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D3,市场营销与品牌传播,D39,印刷包装与广告制作,"Print, Packaging, and Advertising Production",#25F8E0,#1D1D1F,#DBF0EE,印刷包装与广告制作
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D4,会展、空间与现场系统,D41,活动 / 会展运营,Event / MICE Operations,#1D8586,#1D1D1F,#DBF0F0,活动；会展运营
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D4,会展、空间与现场系统,D42,促销 / 活动,Promotions / Events,#37F0FB,#1D1D1F,#DBEFF0,促销；活动
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D4,会展、空间与现场系统,D43,展馆 / 博物馆运营,Exhibition Venues / Museum Operations,#1D97A5,#1D1D1F,#DBEEF0,展馆；博物馆运营
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D4,会展、空间与现场系统,D44,导视与信息设计实务,Wayfinding and Information Design Practice,#5CDDF5,#1D1D1F,#DBEDF0,导视与信息设计实务
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D4,会展、空间与现场系统,D45,现场流程与 ROS（应用）,On-site Processes and ROS (Applications),#2D98B4,#1D1D1F,#DCEBEF,现场流程与；ROS（应用）
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D4,会展、空间与现场系统,D46,沉浸式体验与互动空间,Immersive Experiences and Interactive Spaces,#25C2F8,#1D1D1F,#DBEBF0,沉浸式体验与互动空间
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D5,产品与用户体验,D51,产品管理总论,General Product Management,#5CBCF5,#1D1D1F,#DBE8F0,产品管理总论
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D5,产品与用户体验,D52,用户研究与洞察,User Research and Insights,#2D7CB4,#1D1D1F,#DCE7EF,用户研究与洞察
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D5,产品与用户体验,D53,UX / UI 与交互设计,U X / U I & Interaction Design,#2598F8,#1D1D1F,#DBE6F0,UX；UI；与交互设计
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D5,产品与用户体验,D54,产品战略与增长,Product Strategy and Growth,#165CA2,#FFFFFF,#DBE6F0,产品战略与增长
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D5,产品与用户体验,D55,数字产品与 AI 产品,Digital Products and AI Products,#659EE2,#1D1D1F,#DBE5F0,数字产品与；AI；产品
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D5,产品与用户体验,D56,服务设计与体验系统,Service Design and Experience Systems,#0A6CF5,#FFFFFF,#DBE4F0,服务设计与体验系统
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D5,产品与用户体验,D57,社会化产品与平台体验,Social Products and Platform Experience,#1D4486,#FFFFFF,#DBE3F0,社会化产品与平台体验
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D6,经济与金融系统,D61,经济学原理,Economics Science Principles,#163AA2,#FFFFFF,#DBE0F0,经济学原理
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D6,经济与金融系统,D62,宏观经济,Macroeconomics,#6581E2,#1D1D1F,#DBE0F0,宏观经济
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D6,经济与金融系统,D63,微观经济,Microeconomics,#0A37F5,#FFFFFF,#DBDFF0,微观经济
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D6,经济与金融系统,D64,金融系统与货币,Financial Systems and Currency,#1D2E86,#FFFFFF,#DBDFF0,金融系统与货币
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D6,经济与金融系统,D65,投资与资本市场,Investment and Capital Markets,#3750FB,#FFFFFF,#DBDEF0,投资与资本市场
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D6,经济与金融系统,D66,产业经济,Industry Economics,#1D2AA5,#FFFFFF,#DBDDF0,产业经济
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D6,经济与金融系统,D67,行为经济学,Behavior Economics Science,#5C66F5,#1D1D1F,#DBDCF0,行为经济学
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D6,经济与金融系统,D68,平台经济与数字经济,Platform Economy and Digital Economy,#2D32B4,#FFFFFF,#DCDCEF,平台经济与数字经济
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D6,经济与金融系统,D69,全球贸易与地缘经济,Global Trade and Geoeconomics,#2526F8,#FFFFFF,#DBDBF0,全球贸易与地缘经济
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D7,媒介、互联网与平台,D71,媒介理论,Media Theory,#291D86,#FFFFFF,#DEDBF0,媒介理论
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D7,媒介、互联网与平台,D72,互联网文化,Internet Culture,#5537FB,#FFFFFF,#DEDBF0,互联网文化
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D7,媒介、互联网与平台,D73,平台机制与算法社会,Platform Mechanisms and Algorithmic Society,#361DA5,#FFFFFF,#DFDBF0,平台机制与算法社会
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D7,媒介、互联网与平台,D74,社交媒体研究,Social Media Studies,#7E5CF5,#1D1D1F,#E0DBF0,社交媒体研究
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D7,媒介、互联网与平台,D75,注意力经济,Attention Economy,#502DB4,#FFFFFF,#E1DCEF,注意力经济
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D7,媒介、互联网与平台,D76,虚拟社区与亚文化,Virtual Communities and Subcultures,#6325F8,#FFFFFF,#E1DBF0,虚拟社区与亚文化
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D7,媒介、互联网与平台,D77,AI媒介与生成文明,AI Media and Generative Civilization,#4416A2,#FFFFFF,#E2DBF0,AI媒介与生成文明
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D7,媒介、互联网与平台,D78,数字身份与虚拟人格,Digital Identity and Virtual Persona,#9365E2,#1D1D1F,#E3DBF0,数字身份与虚拟人格
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D8,城市研究与空间治理,D81,城市学,Urban Science,#A65CF5,#1D1D1F,#E5DBF0,城市学
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D8,城市研究与空间治理,D82,城市更新,Urban Renewal,#722DB4,#FFFFFF,#E6DCEF,城市更新
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D8,城市研究与空间治理,D83,社区与公共空间,Community & Public Space,#9925F8,#FFFFFF,#E7DBF0,社区与公共空间
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D8,城市研究与空间治理,D84,城市交通与基础设施,Urban Transport & Infrastructure,#6716A2,#FFFFFF,#E7DBF0,城市交通与基础设施
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D8,城市研究与空间治理,D85,城市文化与夜经济,Urban Culture and Night Economy,#B165E2,#1D1D1F,#E8DBF0,城市文化与夜经济
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D8,城市研究与空间治理,D86,GIS 与空间数据,G I S & Space Data,#A10AF5,#FFFFFF,#E9DBF0,GIS；与空间数据
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D8,城市研究与空间治理,D87,城市治理与公共政策,Urban Governance and Public Policy,#641D86,#FFFFFF,#E9DBF0,城市治理与公共政策
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D8,城市研究与空间治理,D88,智慧城市与数字孪生,Smart Cities and Digital Twins,#C137FB,#1D1D1F,#EADBF0,智慧城市与数字孪生
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D8,城市研究与空间治理,D89,房地产与租赁,Real Estate and Leasing,#811DA5,#FFFFFF,#EBDBF0,房地产与租赁
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D9,未来研究与文明演化,D91,未来学,Futurology,#8D16A2,#FFFFFF,#EDDBF0,未来学
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D9,未来研究与文明演化,D92,技术演化,Technological Evolution,#D465E2,#1D1D1F,#EEDBF0,技术演化
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D9,未来研究与文明演化,D93,文明周期,Civilizational Cycles,#E40AF5,#1D1D1F,#EFDBF0,文明周期
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D9,未来研究与文明演化,D94,AI社会与后人类,AI Society and Posthumanism,#821D86,#FFFFFF,#EFDBF0,AI社会与后人类
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D9,未来研究与文明演化,D95,太空文明与宇宙未来,Space Civilization and Cosmic Futures,#FB37FB,#1D1D1F,#F0DBF0,太空文明与宇宙未来
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D9,未来研究与文明演化,D96,风险社会与系统崩溃,Risk Society and System Collapse,#A51DA0,#FFFFFF,#F0DBEF,风险社会与系统崩溃
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D9,未来研究与文明演化,D97,乌托邦 / 反乌托邦研究,Utopian / Dystopian Studies,#F55CEA,#1D1D1F,#F0DBEF,乌托邦；反乌托邦研究
+AT-ORG,组织、商业与产业,D0,商业、组织与产业,D9,未来研究与文明演化,D98,科幻社会原型,Science Fiction Social Archetypes,#B42DA5,#FFFFFF,#EFDCED,科幻社会原型
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E1,数学,E11,数学思维与通识,Mathematics Thinking & General,#3A861D,#1D1D1F,#E1F0DB,数学思维与通识
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E1,数学,E12,微积分 / 代数 / 几何,Calculus / Algebra / Geometry,#63FB37,#1D1D1F,#E0F0DB,微积分；代数；几何
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E1,数学,E13,概率与统计,Probability and Statistics,#35A51D,#1D1D1F,#DFF0DB,概率与统计
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E1,数学,E14,离散数学 / 图论,Discrete Mathematics / Graph Theory,#6FF55C,#1D1D1F,#DDF0DB,离散数学；图论
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E1,数学,E15,日常数学科普,Popular Mathematics,#37B42D,#1D1D1F,#DDEFDC,日常数学科普
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E1,数学,E16,数学建模,Mathematical Modeling,#2BF825,#1D1D1F,#DBF0DB,数学建模
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E2,物理、化学与宇宙,E21,经典物理,Classical Physics,#5CF56A,#1D1D1F,#DBF0DD,经典物理
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E2,物理、化学与宇宙,E22,现代物理,Modern Physics,#2DB43D,#1D1D1F,#DCEFDE,现代物理
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E2,物理、化学与宇宙,E23,物理学通识与科普,General Physics and Popular Science,#25F846,#1D1D1F,#DBF0DE,物理学通识与科普
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E2,物理、化学与宇宙,E24,普通化学与化学反应,General Chemistry and Chemical Reactions,#16A230,#1D1D1F,#DBF0DF,普通化学与化学反应
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E2,物理、化学与宇宙,E25,材料化学 / 纳米化学,Materials Chemistry / Nanochemistry,#65E280,#1D1D1F,#DBF0E0,材料化学；纳米化学
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E2,物理、化学与宇宙,E26,天文学通识,Astronomy Science General,#0AF544,#1D1D1F,#DBF0E0,天文学通识
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E2,物理、化学与宇宙,E27,宇宙学 / 恒星 / 星系,Cosmology / Stars / Galaxies,#1D863B,#FFFFFF,#DBF0E1,宇宙学；恒星；星系
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E2,物理、化学与宇宙,E28,能源、热力与材料科学,"Energy, Thermodynamics, and Materials Science",#37FB74,#1D1D1F,#DBF0E1,能源；热力与材料科学
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E2,物理、化学与宇宙,E29,化工与过程工业,Chemical Engineering and Process Industries,#1DA54B,#1D1D1F,#DBF0E2,化工与过程工业
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E3,地球与环境科学,E31,地球科学通论,General Earth Science,#16A256,#1D1D1F,#DBF0E5,地球科学通论
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E3,地球与环境科学,E32,地质学 / 板块构造 / 矿物,Geology / Plate Tectonics / Mineralogy,#65E2A2,#1D1D1F,#DBF0E5,地质学；板块构造；矿物
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E3,地球与环境科学,E33,气象与气候,Meteorology & Climate,#0AF584,#1D1D1F,#DBF0E6,气象与气候
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E3,地球与环境科学,E34,海洋学,Ocean Science,#1D8657,#1D1D1F,#DBF0E7,海洋学
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E3,地球与环境科学,E35,自然灾害,Natural Disasters,#37FBA9,#1D1D1F,#DBF0E7,自然灾害
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E3,地球与环境科学,E36,环境科学基础,Environment Science Foundations,#1DA570,#1D1D1F,#DBF0E8,环境科学基础
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E3,地球与环境科学,E37,环境污染与治理,Environment Pollution & Control,#5CF5BF,#1D1D1F,#DBF0E9,环境污染与治理
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E3,地球与环境科学,E38,可持续发展与资源管理,Sustainable Development and Resource Management,#2DB488,#1D1D1F,#DCEFE9,可持续发展与资源管理
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E3,地球与环境科学,E39,环境工程,Environment Engineering,#25F8BB,#1D1D1F,#DBF0EA,环境工程
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E4,生命科学,E41,生物学总论,Biology Science Overview,#1D8674,#1D1D1F,#DBF0EC,生物学；总论
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E4,生命科学,E42,细胞 / 微生物,Cell Biology / Microbiology,#37FBE0,#1D1D1F,#DBF0ED,细胞；微生物
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E4,生命科学,E43,遗传学 / 进化论,Genetics / Evolution,#1DA597,#1D1D1F,#DBF0EE,遗传学；进化论
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E4,生命科学,E44,神经科学通识,Neuroscience General,#5CF5EA,#1D1D1F,#DBF0EF,神经科学
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E4,生命科学,E45,生态学,Ecology Science,#2DB4AF,#1D1D1F,#DCEFEF,生态学
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E4,生命科学,E46,生物技术与合成生物学,Biotechnology & Synthetic Biology,#25F8F8,#1D1D1F,#DBF0F0,生物技术；合成生物学
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E4,生命科学,E47,环境工程与污染治理,Environmental Engineering & Pollution Control,#169CA2,#1D1D1F,#DBEFF0,环境工程；污染治理
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E4,生命科学,E48,水处理与环境卫生,Water Treatment & Sanitation,#65D8E2,#1D1D1F,#DBEEF0,水处理；环境卫生
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E5,植物学与自然观察,E51,植物学通论,General Botany,#5CD7F5,#1D1D1F,#DBECF0,植物学通论
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E5,植物学与自然观察,E52,植物分类与结构,Plant Taxonomy and Structure,#2D94B4,#1D1D1F,#DCEBEF,植物分类与结构
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E5,植物学与自然观察,E53,荒野植物 / 自然观察,Wild Plants / Nature Observation,#25BEF8,#1D1D1F,#DBEAF0,荒野植物；自然观察
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E5,植物学与自然观察,E54,动物学通论,General Zoology,#1675A2,#FFFFFF,#DBE9F0,动物学通论
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E5,植物学与自然观察,E55,哺乳 / 鸟类 / 昆虫,Mammals / Birds / Insects,#65B5E2,#1D1D1F,#DBE8F0,哺乳；鸟类；昆虫
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E5,植物学与自然观察,E56,动物行为学与生态互动,Animal Behavior and Ecological Interaction,#0A97F5,#1D1D1F,#DBE8F0,动物行为学与生态互动
+AT-SCI,自然、生命与健康科学,E0,数学与基础科学,E5,植物学与自然观察,E57,自然记录与生态摄影,Nature Documentation and Ecological Photography,#1D5886,#FFFFFF,#DBE7F0,自然记录与生态摄影
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F1,艺术史与理论,F11,艺术通论 / 理论,General Art Theory,#271D86,#FFFFFF,#DDDBF0,艺术通论；理论
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F1,艺术史与理论,F12,艺术史,Art History,#5337FB,#FFFFFF,#DEDBF0,艺术史
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F1,艺术史与理论,F13,建筑 / 景观史,Architectural / Landscape History,#371DA5,#FFFFFF,#DFDBF0,建筑；景观史
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F1,艺术史与理论,F14,装饰与纹样,Decoration and Ornament,#815CF5,#1D1D1F,#E0DBF0,装饰与纹样
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F1,艺术史与理论,F15,世界观与设定艺术,Worldbuilding & Design Art,#542DB4,#FFFFFF,#E1DCEF,世界观与设定艺术
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F1,艺术史与理论,F16,博物馆展陈美学与叙事,Museum Exhibition Aesthetics and Narrative,#6D25F8,#FFFFFF,#E2DBF0,博物馆展陈美学与叙事
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F2,绘画与影像,F21,素描 / 绘图,Sketching / Drawing,#A25CF5,#1D1D1F,#E5DBF0,素描；绘图
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F2,绘画与影像,F22,平涂 / 水彩 / 综合材料,Flat Painting / Watercolor / Mixed Media,#712DB4,#FFFFFF,#E6DCEF,平涂；水彩；综合材料
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F2,绘画与影像,F23,摄影,Photography,#9B25F8,#FFFFFF,#E7DBF0,摄影
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F2,绘画与影像,F24,人像 / 画册 / 作品集,Portraiture / Albums / Portfolios,#6B16A2,#FFFFFF,#E8DBF0,人像；画册；作品集
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F2,绘画与影像,F25,数码后期与图像处理,Digital Post-production and Image Processing,#B765E2,#1D1D1F,#E9DBF0,数码后期与图像处理
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F2,绘画与影像,F26,AI生成图像与视觉实验,AI-generated Images and Visual Experimentation,#B00AF5,#FFFFFF,#EADBF0,AI生成图像与视觉实验
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F3,建筑、空间与场景美学,F31,建筑理论与评论,Architectural Theory and Criticism,#8916A2,#FFFFFF,#ECDBF0,建筑理论与评论
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F3,建筑、空间与场景美学,F32,室内与陈设美学,Interior and Furnishing Aesthetics,#D465E2,#1D1D1F,#EEDBF0,室内与陈设美学
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F3,建筑、空间与场景美学,F33,景观与场所营造,Landscape and Place-making,#E90AF5,#1D1D1F,#EFDBF0,景观与场所营造
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F3,建筑、空间与场景美学,F34,展陈叙事与空间动线,Exhibition Narrative and Spatial Circulation,#861D85,#FFFFFF,#F0DBEF,展陈叙事与空间动线
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F3,建筑、空间与场景美学,F35,空间氛围与沉浸体验,Spatial Atmosphere and Immersive Experience,#FB37EC,#1D1D1F,#F0DBEF,空间氛围与沉浸体验
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F4,视觉传达与信息设计,F41,版式与构图,Layout and Composition,#861D72,#FFFFFF,#F0DBEC,版式与构图
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F4,视觉传达与信息设计,F42,字体 / 排印,Typography / Typesetting,#FB37CC,#1D1D1F,#F0DBEB,字体；排印
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F4,视觉传达与信息设计,F43,网页 / UI 设计,Web / UI Design,#A51D7D,#FFFFFF,#F0DBEA,网页；UI；设计
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F4,视觉传达与信息设计,F44,包装 / 装帧,Packaging / Bookbinding,#F55CC0,#1D1D1F,#F0DBE9,包装；装帧
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F4,视觉传达与信息设计,F45,信息图表与数据可视化,Infographics and Data Visualization,#B42D7F,#FFFFFF,#EFDCE8,信息图表与数据可视化
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F4,视觉传达与信息设计,F46,品牌视觉系统 VIS,Brand Visual Systems V I S,#F8259B,#1D1D1F,#F0DBE7,品牌视觉系统；VIS
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F5,服饰与角色造型,F51,制服 / 服装绘制,Uniform / Costume Drawing,#F55C9F,#1D1D1F,#F0DBE4,制服；服装绘制
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F5,服饰与角色造型,F52,角色造型 / 化妆,Character Design / Makeup,#B42D5D,#FFFFFF,#EFDCE3,角色造型；化妆
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F5,服饰与角色造型,F53,军装美学,Military Uniforms Aesthetics,#F8255F,#1D1D1F,#F0DBE1,军装美学
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F5,服饰与角色造型,F54,道具、装备与角色世界观,"Props, Equipment, and Character Worldbuilding",#A21631,#FFFFFF,#F0DBDF,道具；装备与角色世界观
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F6,小说与虚构叙事,F61,长篇 / 中短篇小说,Novels / Short Fiction,#A21620,#FFFFFF,#F0DBDC,长篇；中短篇小说
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F6,小说与虚构叙事,F62,漫画与图像小说,Comics and Graphic Novels,#E26568,#1D1D1F,#F0DBDC,漫画与图像小说
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F6,小说与虚构叙事,F63,剧本与电影叙事,Screenwriting and Cinematic Narrative,#F5100A,#1D1D1F,#F0DBDB,剧本与电影叙事
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F6,小说与虚构叙事,F64,世界构建 / 虚拟叙事,Worldbuilding / Virtual Narrative,#86251D,#FFFFFF,#F0DDDB,世界构建；虚拟叙事
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F6,小说与虚构叙事,F65,互动叙事 / 新媒体叙事,Interactive Narrative / New Media Narrative,#FB5037,#1D1D1F,#F0DDDB,互动叙事；新媒体叙事
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F6,小说与虚构叙事,F66,ARG / 沉浸式故事系统,ARG / Immersive Story Systems,#A5351D,#FFFFFF,#F0DFDB,ARG；沉浸式故事系统
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F7,音乐与舞台,F71,音乐史与理论,Music History & Theory,#863C1D,#FFFFFF,#F0E1DB,音乐史与理论
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F7,音乐与舞台,F72,作曲与表演,Composition and Performance,#FB8137,#1D1D1F,#F0E3DB,作曲与表演
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F7,音乐与舞台,F73,戏剧与舞台艺术,Drama and Stage Arts,#A55B1D,#FFFFFF,#F0E5DB,戏剧与舞台艺术
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F7,音乐与舞台,F74,展演、多媒体与现场视觉,"Performance, Multimedia, and Live Visuals",#F5AF5C,#1D1D1F,#F0E6DB,展演；多媒体与现场视觉
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F8,服饰、穿戴与物用美学,F81,纺织与面料,Textiles and Fabrics,#F5C15C,#1D1D1F,#F0E9DB,纺织与面料
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F8,服饰、穿戴与物用美学,F82,服装与服饰,Apparel and Clothing,#B4912D,#1D1D1F,#EFEADC,服装与服饰
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F8,服饰、穿戴与物用美学,F83,皮革、箱包与鞋履,"Leather, Bags, and Footwear",#F8D325,#1D1D1F,#F0ECDB,皮革；箱包与鞋履
+AT-ART,艺术、设计与叙事,F0,艺术、设计与叙事,F8,服饰、穿戴与物用美学,F84,珠宝、钟表与奢侈品,"Jewelry, Horology, and Luxury Goods",#A29516,#1D1D1F,#F0EEDB,珠宝；钟表与奢侈品
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G1,文学通识与语言,G11,文学史与批评,Literary History and Criticism,#861D2E,#FFFFFF,#F0DBDE,文学史与批评
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G1,文学通识与语言,G12,写作通识,Writing General,#FB3748,#1D1D1F,#F0DBDD,写作通识
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G1,文学通识与语言,G13,语言学 / 语法,Linguistics / Grammar,#A51D20,#FFFFFF,#F0DBDB,语言学；语法
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G1,文学通识与语言,G14,各语种入门,Language Introduction,#F5635C,#1D1D1F,#F0DCDB,各语种入门
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G1,文学通识与语言,G15,词典 / 词库 / 术语表,Dictionaries / Lexicons / Glossaries,#B43C2D,#FFFFFF,#EFDEDC,词典；词库；术语表
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G2,历史与文化遗产,G21,世界 / 区域史,World / Regional History,#F5805C,#1D1D1F,#F0E0DB,世界；区域史
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G2,历史与文化遗产,G22,中国 / 亚洲史,Chinese / Asian History,#B4542D,#FFFFFF,#EFE1DC,中国；亚洲史
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G2,历史与文化遗产,G23,传记与家族史,Biography and Family History,#F86D25,#1D1D1F,#F0E2DB,传记与家族史
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G2,历史与文化遗产,G24,文化遗产与装帧工艺,Cultural Heritage and Bookbinding Crafts,#A24D16,#FFFFFF,#F0E3DB,文化遗产与装帧工艺
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G2,历史与文化遗产,G25,稀见书 / 版本学,Rare Books / Bibliography,#E29C65,#1D1D1F,#F0E4DB,稀见书；版本学
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G2,历史与文化遗产,G26,文明交流与全球史,Civilizational Exchange and Global History,#F57F0A,#1D1D1F,#F0E5DB,文明交流与全球史
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G3,写作与逻辑,G31,写作技法,Writing Techniques,#A26D16,#1D1D1F,#F0E8DB,写作技法
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G3,写作与逻辑,G32,叙事学 / 修辞,Narrative Science / Rhetoric,#E2BB65,#1D1D1F,#F0E9DB,叙事学；修辞
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G3,写作与逻辑,G33,形式逻辑 / 论证,Formal Logic / Argumentation,#F5BB0A,#1D1D1F,#F0EBDB,形式逻辑；论证
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G3,写作与逻辑,G34,学术写作与引注,Academic Writing and Citation,#86731D,#FFFFFF,#F0ECDB,学术写作与引注
+AT-SOC,社会、历史与文明,G0,文学、语言与历史,G3,写作与逻辑,G35,结构化表达与演讲,Structured Expression and Public Speaking,#FBE537,#1D1D1F,#F0EEDB,结构化表达与演讲
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I1,烹饪与饮食,I11,烘焙 / 面包,Baking / Bread,#4A861D,#1D1D1F,#E4F0DB,烘焙；面包
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I1,烹饪与饮食,I12,甜品与饮品,Desserts and Beverages,#7EFB37,#1D1D1F,#E3F0DB,甜品与饮品
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I1,烹饪与饮食,I13,家常料理,Home Cooking,#46A51D,#1D1D1F,#E1F0DB,家常料理
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I1,烹饪与饮食,I14,料理与烹饪,Cuisine and Cooking,#80F55C,#1D1D1F,#E0F0DB,料理与烹饪
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I1,烹饪与饮食,I15,食物文化与地域饮食,Food Culture and Regional Cuisine,#44B42D,#1D1D1F,#DFEFDC,食物文化与地域饮食
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I2,手帐与生活美学,I21,手帐方法 / 效率文具,Journaling Methods / Productivity Stationery,#65F55C,#1D1D1F,#DCF0DB,手帐方法；效率文具
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I2,手帐与生活美学,I22,园艺 / 花艺,Gardening / Floriculture,#2EB42D,#1D1D1F,#DCEFDC,园艺；花艺
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I2,手帐与生活美学,I23,家居与生活设计,Home & Life Design,#25F82E,#1D1D1F,#DBF0DC,家居与生活设计
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I2,手帐与生活美学,I24,收纳与整理,Storage and Organization,#16A223,#1D1D1F,#DBF0DD,收纳与整理
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I2,手帐与生活美学,I25,家居流程与组织,Home Workflow and Organization,#65E276,#1D1D1F,#DBF0DE,家居流程与组织
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I2,手帐与生活美学,I26,慢生活与日常仪式,Slow Living and Daily Rituals,#0AF537,#1D1D1F,#DBF0DF,慢生活与日常仪式
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I3,旅行与探索,I31,旅行指南与游览,Travel Guides and Sightseeing,#16A241,#1D1D1F,#DBF0E1,旅行指南与游览
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I3,旅行与探索,I32,城市地理与文化,Urban Geography and Culture,#65E293,#1D1D1F,#DBF0E3,城市地理与文化
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I3,旅行与探索,I33,探险与野外生存,Adventure and Wilderness Survival,#0AF570,#1D1D1F,#DBF0E4,探险与野外生存
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I3,旅行与探索,I34,城市漫游与规划观察,Urban Wandering and Planning Observation,#1D8651,#1D1D1F,#DBF0E5,城市漫游与规划观察
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I3,旅行与探索,I35,地图、路线与空间记录,"Maps, Routes, and Spatial Documentation",#37FBA4,#1D1D1F,#DBF0E7,地图；路线与空间记录
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I4,生活服务与生命礼仪,I41,美容美发与形象管理,"Beauty, Hairdressing, and Image Management",#1D8664,#1D1D1F,#DBF0E9,美容美发与形象管理
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I4,生活服务与生命礼仪,I42,孕婴童与家庭照护,"Maternity, Childcare, and Family Care",#37FBC8,#1D1D1F,#DBF0EB,孕婴童与家庭照护
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I4,生活服务与生命礼仪,I43,宠物饲养与服务,Pet Keeping and Services,#1DA58A,#1D1D1F,#DBF0EC,宠物饲养与服务
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I4,生活服务与生命礼仪,I44,婚庆礼仪,Wedding Rituals,#5CF5E0,#1D1D1F,#DBF0ED,婚庆礼仪
+AT-LIFE,生活、城市与探索,I0,生活、城市与探索,I4,生活服务与生命礼仪,I45,殡葬与生命礼仪,Funeral and Life-cycle Rituals,#2DB4A9,#1D1D1F,#DCEFEE,殡葬与生命礼仪
+AT-ART,艺术、设计与叙事,K0,动漫、游戏与设定,K1,漫画与插画集,K11,漫画角色设定,Comics Character Design,#211D86,#FFFFFF,#DCDBF0,漫画角色设定
+AT-ART,艺术、设计与叙事,K0,动漫、游戏与设定,K1,漫画与插画集,K12,系列画集与原画,Serial Art Books and Original Art,#6D37FB,#FFFFFF,#E1DBF0,系列画集与原画
+AT-ART,艺术、设计与叙事,K0,动漫、游戏与设定,K1,漫画与插画集,K13,同人与插画精选,Fan Art and Illustration Selections,#641DA5,#FFFFFF,#E6DBF0,同人与插画精选
+AT-ART,艺术、设计与叙事,K0,动漫、游戏与设定,K2,动画、游戏美术与设定,K21,动画电影设定,Animated Film Production Design,#CF5CF5,#1D1D1F,#EBDBF0,动画电影设定
+AT-ART,艺术、设计与叙事,K0,动漫、游戏与设定,K2,动画、游戏美术与设定,K22,游戏世界与角色设定,Game Worlds and Character Design,#B42DB4,#FFFFFF,#EFDCEF,游戏世界与角色设定
+AT-ART,艺术、设计与叙事,K0,动漫、游戏与设定,K2,动画、游戏美术与设定,K23,系列官方美术集,Official Serial Art Books,#F825C4,#1D1D1F,#F0DBEB,系列官方美术集
+AT-ART,艺术、设计与叙事,K0,动漫、游戏与设定,K3,游戏与互动娱乐,K31,游戏叙事,Games Narrative,#A2165F,#FFFFFF,#F0DBE6,游戏叙事
+AT-ART,艺术、设计与叙事,K0,动漫、游戏与设定,K3,游戏与互动娱乐,K32,关卡与机制设计,Level and Mechanism Design,#E26597,#1D1D1F,#F0DBE3,关卡与机制设计
+AT-ART,艺术、设计与叙事,K0,动漫、游戏与设定,K3,游戏与互动娱乐,K33,跑团 / LARP / ARG,Tabletop RPG / LARP / ARG,#F50A4B,#1D1D1F,#F0DBE1,跑团；LARP；ARG
+AT-ART,艺术、设计与叙事,K0,动漫、游戏与设定,K3,游戏与互动娱乐,K34,虚拟社区与玩家文化,Virtual Communities and Player Culture,#861D2E,#FFFFFF,#F0DBDE,虚拟社区与玩家文化
+AT-ART,艺术、设计与叙事,K0,动漫、游戏与设定,K3,游戏与互动娱乐,K35,玩具与玩教具,Toys and Educational Playthings,#FB373D,#1D1D1F,#F0DBDB,玩具与玩教具
+AT-SOC,社会、历史与文明,L0,散文、纪实与现实书写,L1,散文与心灵文学,L11,散文随笔,Essays and Sketches,#1D8586,#1D1D1F,#DBF0F0,散文随笔
+AT-SOC,社会、历史与文明,L0,散文、纪实与现实书写,L1,散文与心灵文学,L12,人生随笔 / 心灵文学,Life Essays / Spiritual Literature,#37D3FB,#1D1D1F,#DBECF0,人生随笔；心灵文学
+AT-SOC,社会、历史与文明,L0,散文、纪实与现实书写,L1,散文与心灵文学,L13,纪实文学与报告文学,Documentary Literature and Reportage,#1D6FA5,#FFFFFF,#DBE8F0,纪实文学与报告文学
+AT-SOC,社会、历史与文明,L0,散文、纪实与现实书写,L1,散文与心灵文学,L14,访谈、观察与社会记录,"Interviews, Observation, and Social Documentation",#5C9AF5,#1D1D1F,#DBE3F0,访谈；观察与社会记录
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T1,软件与程序开发,T11,程序设计与语言,Programming Design and Languages,#1D8669,#1D1D1F,#DBF0EA,程序设计与语言
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T1,软件与程序开发,T12,移动 / 跨端 / Objective-C,Mobile / Cross-platform / Objective-C,#37FBCE,#1D1D1F,#DBF0EB,移动；跨端；Objective-C
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T1,软件与程序开发,T13,图形 / 计算机艺术,Graphics / Computer Art,#1DA58B,#1D1D1F,#DBF0EC,图形；计算机艺术
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T1,软件与程序开发,T14,AR / VR / 交互,A R / V R / Interaction,#5CF5DE,#1D1D1F,#DBF0ED,AR；VR；交互
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T1,软件与程序开发,T15,数据工程,Data Engineering,#2DB4A6,#1D1D1F,#DCEFED,数据工程
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T1,软件与程序开发,T16,软件工程 / 测试 / DevOps,Software Engineering / Testing / DevOps,#25F8EB,#1D1D1F,#DBF0EF,软件工程；测试；DevOps
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T1,软件与程序开发,T17,网络与系统架构,Network and System Architecture,#16A29F,#1D1D1F,#DBF0F0,网络与系统架构
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T2,人工智能 与智能系统,T21,AI基础理论,A I Foundations Theory,#5CE5F5,#1D1D1F,#DBEEF0,AI基础理论
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T2,人工智能 与智能系统,T22,机器学习,Machine Learning,#2DA2B4,#1D1D1F,#DCEDEF,机器学习
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T2,人工智能 与智能系统,T23,大语言模型,Large Language Models,#25D5F8,#1D1D1F,#DBEDF0,大语言模型
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T2,人工智能 与智能系统,T24,多模态系统,Multimodal Systems,#1686A2,#1D1D1F,#DBECF0,多模态系统
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T2,人工智能 与智能系统,T25,智能体与 Agent,Agents & A g e n t,#65C5E2,#1D1D1F,#DBEBF0,智能体与；Agent
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T2,人工智能 与智能系统,T26,推荐系统与搜索,Recommendation Systems and Search,#0AB8F5,#1D1D1F,#DBEBF0,推荐系统与搜索
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T2,人工智能 与智能系统,T27,AI工作流与自动化,AI Workflows and Automation,#1D6786,#FFFFFF,#DBEAF0,AI工作流与自动化
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T2,人工智能 与智能系统,T28,AI产品与应用,AI Products and Applications,#37BBFB,#1D1D1F,#DBE9F0,AI产品与应用
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T2,人工智能 与智能系统,T29,AI伦理与安全,A I Ethics & Security,#1D74A5,#FFFFFF,#DBE9F0,AI伦理与安全
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T3,XR 与空间计算,T31,AR 增强现实,AR Augmented Reality,#165FA2,#FFFFFF,#DBE6F0,AR；增强现实
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T3,XR 与空间计算,T32,VR 虚拟现实,VR Virtual Reality,#65A2E2,#1D1D1F,#DBE5F0,VR；虚拟现实
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T3,XR 与空间计算,T33,MR 混合现实,MR Mixed Reality,#0A74F5,#1D1D1F,#DBE4F0,MR；混合现实
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T3,XR 与空间计算,T34,visionOS 与空间交互,v i s i o n O S & Space Interaction,#1D4986,#FFFFFF,#DBE4F0,visionOS；与空间交互
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T3,XR 与空间计算,T35,数字孪生,Digital Twins,#3781FB,#1D1D1F,#DBE3F0,数字孪生
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T3,XR 与空间计算,T36,空间 UI / UX,Space U I / U X,#1D4BA5,#FFFFFF,#DBE2F0,空间；UI；UX
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T3,XR 与空间计算,T37,空间叙事与展演,Spatial Narrative and Performance,#5C8BF5,#1D1D1F,#DBE1F0,空间叙事与展演
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T3,XR 与空间计算,T38,虚拟展馆与数字空间,Virtual Exhibition Halls and Digital Spaces,#2D51B4,#FFFFFF,#DCE1EF,虚拟展馆与数字空间
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T4,数据科学与数据系统,T41,数据科学,Data Science,#1D2D86,#FFFFFF,#DBDEF0,数据科学
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T4,数据科学与数据系统,T42,数据可视化,Data Visualization,#374EFB,#FFFFFF,#DBDDF0,数据可视化
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T4,数据科学与数据系统,T43,数据库系统,Database Systems,#1D29A5,#FFFFFF,#DBDDF0,数据库系统
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T4,数据科学与数据系统,T44,云计算,Cloud Computing,#5C64F5,#1D1D1F,#DBDCF0,云计算
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T4,数据科学与数据系统,T45,网络与通信,Networks and Communications,#2D30B4,#FFFFFF,#DCDCEF,网络与通信
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T4,数据科学与数据系统,T46,网络安全,Network Security,#2825F8,#FFFFFF,#DBDBF0,网络安全
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T4,数据科学与数据系统,T47,区块链与分布式系统,Blockchain and Distributed Systems,#1C16A2,#FFFFFF,#DCDBF0,区块链与分布式系统
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T4,数据科学与数据系统,T48,数字身份系统,Digital Identity Systems,#6E65E2,#1D1D1F,#DDDBF0,数字身份系统
+AT-TEC,计算、工程与互动技术,T0,计算、AI与数字技术,T4,数据科学与数据系统,T49,信息架构,Information Architecture,#230AF5,#FFFFFF,#DDDBF0,信息架构
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U1,建筑、三维与空间技术,U11,建筑施工与行业,Construction and Building Industry,#861D72,#FFFFFF,#F0DBEC,建筑施工与行业
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U1,建筑、三维与空间技术,U12,建筑学,Architecture Science,#FB37CF,#1D1D1F,#F0DBEB,建筑学
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U1,建筑、三维与空间技术,U13,三维建模 / 数字雕刻,3D Modeling / Digital Sculpting,#A51D82,#FFFFFF,#F0DBEB,三维建模；数字雕刻
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U1,建筑、三维与空间技术,U14,交通 / 道路与地图集,Transportation / Roads and Atlases,#F55CC9,#1D1D1F,#F0DBEA,交通；道路与地图集
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U1,建筑、三维与空间技术,U15,测绘 / GIS / 遥感,Surveying / GIS / Remote Sensing,#B42D89,#FFFFFF,#EFDCE9,测绘；GIS；遥感
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U1,建筑、三维与空间技术,U16,参数化设计与数字建筑,Parametric Design and Digital Architecture,#F825AF,#1D1D1F,#F0DBE9,参数化设计与数字建筑
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U1,建筑、三维与空间技术,U17,建筑材料与部品,Building Materials and Components,#A2166D,#FFFFFF,#F0DBE8,建筑材料与部品
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U1,建筑、三维与空间技术,U18,暖通空调与建筑机电,HVAC and Building MEP,#E265AE,#1D1D1F,#F0DBE7,暖通空调与建筑机电
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U1,建筑、三维与空间技术,U19,建筑五金与管道,Building Hardware and Plumbing,#F50A8D,#1D1D1F,#F0DBE7,建筑五金与管道
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U2,工业设计与数字制造,U21,工业设计,Industrial Design,#F55C9F,#1D1D1F,#F0DBE4,工业设计
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U2,工业设计与数字制造,U22,数字制造,Digital Manufacturing,#B42D64,#FFFFFF,#EFDCE4,数字制造
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U2,工业设计与数字制造,U23,3D打印,3D Printing,#F82575,#1D1D1F,#F0DBE3,3D打印
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U2,工业设计与数字制造,U24,CNC 与加工,CNC and Machining,#A21647,#FFFFFF,#F0DBE2,CNC；与加工
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U2,工业设计与数字制造,U25,材料与工艺,Materials and Processes,#E2658C,#1D1D1F,#F0DBE2,材料与工艺
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U2,工业设计与数字制造,U26,人机工程,Ergonomics,#F50A4D,#1D1D1F,#F0DBE1,人机工程
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U2,工业设计与数字制造,U27,智能硬件,Smart Hardware,#861D38,#FFFFFF,#F0DBE0,智能硬件
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U2,工业设计与数字制造,U28,Maker 与原型制作,Maker and Prototyping,#FB3763,#1D1D1F,#F0DBE0,Maker；与原型制作
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U2,工业设计与数字制造,U29,机械装备与仪器仪表,Mechanical Equipment and Instrumentation,#A51D37,#FFFFFF,#F0DBDF,机械装备与仪器仪表
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U3,机器人与自动化,U31,机器人基础,Robotics Foundations,#A21620,#FFFFFF,#F0DBDC,机器人基础
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U3,机器人与自动化,U32,自动控制,Automatic Control,#E26569,#1D1D1F,#F0DBDC,自动控制
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U3,机器人与自动化,U33,无人系统,Unmanned Systems,#F50C0A,#1D1D1F,#F0DBDB,无人系统
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U3,机器人与自动化,U34,传感器与感知,Sensors and Perception,#86231D,#FFFFFF,#F0DCDB,传感器与感知
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U3,机器人与自动化,U35,计算机视觉,Computer Visual,#FB4937,#1D1D1F,#F0DDDB,计算机视觉
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U3,机器人与自动化,U36,智能交互,Intelligent Interaction,#A52F1D,#FFFFFF,#F0DEDB,智能交互
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U3,机器人与自动化,U37,自动化工作流,Automated Workflows,#F5775C,#1D1D1F,#F0DFDB,自动化工作流
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U4,能源、交通与未来工业,U41,能源系统,Energy Systems,#863C1D,#FFFFFF,#F0E1DB,能源系统
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U4,能源、交通与未来工业,U42,电力与储能,Power and Energy Storage,#FB7637,#1D1D1F,#F0E2DB,电力与储能
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U4,能源、交通与未来工业,U43,新能源技术,New Energy Technologies,#A54D1D,#FFFFFF,#F0E2DB,新能源技术
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U4,能源、交通与未来工业,U44,智能交通,Intelligent Transport,#F5975C,#1D1D1F,#F0E3DB,智能交通
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U4,能源、交通与未来工业,U45,航空航天,Aerospace,#B4652D,#1D1D1F,#EFE4DC,航空航天
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U4,能源、交通与未来工业,U46,太空技术,Space Technology,#F88425,#1D1D1F,#F0E4DB,太空技术
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U4,能源、交通与未来工业,U47,未来工业系统,Future Industrial Systems,#A25916,#FFFFFF,#F0E5DB,未来工业系统
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U4,能源、交通与未来工业,U48,煤炭与矿产资源,Coal and Mineral Resources,#E2A465,#1D1D1F,#F0E6DB,煤炭与矿产资源
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U4,能源、交通与未来工业,U49,石油天然气工业,Oil and Gas Industry,#F5890A,#1D1D1F,#F0E6DB,石油天然气工业
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U5,交通载具与运载工具,U51,汽车工程与配件,Automotive Engineering and Parts,#F5C15C,#1D1D1F,#F0E9DB,汽车工程与配件
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U5,交通载具与运载工具,U52,摩托车与动力两轮,Motorcycles and Powered Two-wheelers,#B4962D,#1D1D1F,#EFEBDC,摩托车与动力两轮
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U5,交通载具与运载工具,U53,自行车与慢行交通,Bicycles and Slow Mobility,#F8E525,#1D1D1F,#F0EEDB,自行车与慢行交通
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U6,物流、航运与供应链,U61,物流与供应链,Logistics and Supply Chain,#9EA216,#1D1D1F,#F0F0DB,物流与供应链
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U6,物流、航运与供应链,U62,轨道交通,Rail Transit,#CFE265,#1D1D1F,#EDF0DB,轨道交通
+AT-TEC,计算、工程与互动技术,U0,工程、制造与空间技术,U6,物流、航运与供应链,U63,海事与船舶,Maritime and Shipping,#B4F50A,#1D1D1F,#EAF0DB,海事与船舶
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V1,游戏与互动技术,V11,游戏设计方法,Games Design Methods,#25861D,#FFFFFF,#DDF0DB,游戏设计方法
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V1,游戏与互动技术,V12,桌游 / 主持 / 规则,Board Games / Hosting / Rules,#37FB37,#1D1D1F,#DBF0DB,桌游；主持；规则
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V1,游戏与互动技术,V13,生存 / 结绳 / 造型技巧,Survival / Knot-tying / Modeling Techniques,#1DA526,#1D1D1F,#DBF0DC,生存；结绳；造型技巧
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V1,游戏与互动技术,V14,密室与关卡设计,Escape Rooms and Level Design,#5CF571,#1D1D1F,#DBF0DE,密室与关卡设计
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V1,游戏与互动技术,V15,虚拟世界与在线系统,Virtual Worlds and Online Systems,#2DB448,#1D1D1F,#DCEFE0,虚拟世界与在线系统
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V2,农业与食品科学,V21,农业科学,Agriculture Science,#5CF58E,#1D1D1F,#DBF0E2,农业科学
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V2,农业与食品科学,V22,园艺 / 果蔬,Horticulture / Fruits and Vegetables,#2DB460,#1D1D1F,#DCEFE3,园艺；果蔬
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V2,农业与食品科学,V23,食品科学与工艺,Food Science and Processing,#25F87E,#1D1D1F,#DBF0E4,食品科学与工艺
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V2,农业与食品科学,V24,可持续农业与生态种植,Sustainable Agriculture and Ecological Farming,#16A257,#1D1D1F,#DBF0E5,可持续农业与生态种植
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V2,农业与食品科学,V25,畜牧业,Animal Husbandry,#65E2A5,#1D1D1F,#DBF0E6,畜牧业
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V2,农业与食品科学,V26,渔业与水产,Fisheries and Aquaculture,#0AF58D,#1D1D1F,#DBF0E7,渔业与水产
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V2,农业与食品科学,V27,林业与花卉,Forestry and Floriculture,#1D865C,#1D1D1F,#DBF0E8,林业与花卉
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V3,医学与健康,V31,医学通论与临床,General Medicine and Clinical Practice,#16A27C,#1D1D1F,#DBF0EA,医学通论与临床
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V3,医学与健康,V32,公共卫生,Public Health,#65E2C4,#1D1D1F,#DBF0EB,公共卫生
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V3,医学与健康,V33,传统医学 / 中医,Traditional Medicine / TCM,#0AF5C6,#1D1D1F,#DBF0EC,传统医学；中医
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V3,医学与健康,V34,健康与养生,Health and Wellness,#1D8674,#1D1D1F,#DBF0EC,健康与养生
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V3,医学与健康,V35,运动科学与人体机能,Exercise Science and Human Performance,#37FBE1,#1D1D1F,#DBF0ED,运动科学与人体机能
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V3,医学与健康,V36,数字医疗与健康科技,Digital Health and Health Technology,#1DA597,#1D1D1F,#DBF0EE,数字医疗与健康科技
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V3,医学与健康,V37,口腔医学,Dentistry,#5CF5EB,#1D1D1F,#DBF0EF,口腔医学
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V3,医学与健康,V38,康复医学,Rehabilitation Medicine,#2DB4AF,#1D1D1F,#DCEFEF,康复医学
+AT-SCI,自然、生命与健康科学,V0,游戏、医学与应用科学,V3,医学与健康,V39,老年健康与照护,Geriatric Health and Care,#25F8F8,#1D1D1F,#DBF0F0,老年健康与照护
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z1,方法论与认知系统,Z11,认知科学,Cognition Science,#1D5D86,#FFFFFF,#DBE8F0,认知科学
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z1,方法论与认知系统,Z12,元学习,Metalearning,#37A8FB,#1D1D1F,#DBE7F0,元学习
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z1,方法论与认知系统,Z13,方法论,Methodology,#1D68A5,#FFFFFF,#DBE7F0,方法论
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z1,方法论与认知系统,Z14,知识管理,Knowledge Management,#5CACF5,#1D1D1F,#DBE6F0,知识管理
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z1,方法论与认知系统,Z15,跨学科研究,Interdisciplinary Research,#2D70B4,#FFFFFF,#DCE5EF,跨学科研究
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z1,方法论与认知系统,Z16,意图计算,Intent Computing,#2589F8,#1D1D1F,#DBE5F0,意图计算
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z1,方法论与认知系统,Z17,系统建模,Systems Modeling,#1654A2,#FFFFFF,#DBE4F0,系统建模
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z1,方法论与认知系统,Z18,创造力研究,Creativity Research,#6599E2,#1D1D1F,#DBE4F0,创造力研究
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z2,档案、索引与知识组织,Z21,分类学,Taxonomy,#5C8EF5,#1D1D1F,#DBE2F0,分类学
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z2,档案、索引与知识组织,Z22,图书馆学,Library Science,#2D55B4,#FFFFFF,#DCE1EF,图书馆学
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z2,档案、索引与知识组织,Z23,档案学,Archives Science,#255DF8,#FFFFFF,#DBE0F0,档案学
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z2,档案、索引与知识组织,Z24,标签系统,Tagging Systems,#1637A2,#FFFFFF,#DBE0F0,标签系统
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z2,档案、索引与知识组织,Z25,卡片盒系统,Slip-box Systems,#657EE2,#1D1D1F,#DBDFF0,卡片盒系统
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z2,档案、索引与知识组织,Z26,知识图谱,Knowledge Graphs,#0A32F5,#FFFFFF,#DBDEF0,知识图谱
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z2,档案、索引与知识组织,Z27,数字资产管理,Digital Asset Management,#1D2C86,#FFFFFF,#DBDEF0,数字资产管理
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z3,炁构 世界系统,Z31,城市人格,Urban Personality,#161DA2,#FFFFFF,#DBDCF0,城市人格
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z3,炁构 世界系统,Z32,文明阵营,Civilizational Factions,#6568E2,#1D1D1F,#DBDCF0,文明阵营
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z3,炁构 世界系统,Z33,创作者人格,Creator Persona,#0B0AF5,#FFFFFF,#DBDBF0,创作者人格
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z3,炁构 世界系统,Z34,世界观设定,Worldbuilding Design,#211D86,#FFFFFF,#DCDBF0,世界观设定
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z3,炁构 世界系统,Z35,展演宇宙,Performance Universe,#4237FB,#FFFFFF,#DCDBF0,展演宇宙
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z3,炁构 世界系统,Z36,MR 空间系统,M R Space Systems,#291DA5,#FFFFFF,#DDDBF0,MR；空间系统
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z3,炁构 世界系统,Z37,创意地图,Creative Atlas,#6D5CF5,#FFFFFF,#DDDBF0,创意地图
+AT-META,方法论、档案与Qigou元系统,Z0,META元系统,Z3,炁构 世界系统,Z38,文明模拟,Civilization Simulation,#402DB4,#FFFFFF,#DEDCEF,文明模拟
