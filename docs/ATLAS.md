@@ -17,11 +17,14 @@
 | `miniprogram/data/theme-taxonomy.js` | A—Z 学科树（图书馆式） |
 | `miniprogram/data/expo-industry.js` | 展业侧面 20/82 → 学科 themeTags |
 | `miniprogram/data/theme-colors.js` | 色彩 |
-| `miniprogram/data/atlas-catalog.js` | 大类/小类/精确码 DDC 对照 |
+| `scripts/atlas-data/atlas-catalog.js` | 大类/小类/精确码 DDC 对照（构建数据） |
+| `data/atlas-l2.csv` | 383 条精确码及 hex / on / soft，对齐 CODEDICT v3.4.0 |
 
 ## 一句话
 
 **一套 Atlas：** 八大域导航 + A—Z 学科精确码 + 场景行动/治理 + 展业侧面映射；同一标签包可打印成书标、书柜签、导视背面签、热敏条与作品卡。不另立 X 族，主题用「农业」不用「农业展」。
+
+383 条精确码（`A11` 这一级）的中文名与 hex / on / soft 以 `data/atlas-l2.csv` 为准，对齐 CODEDICT v3.4.0。用法、色值规则，以及「学科树精确码」和「资产包辅码」为什么不能都叫 L2，见 `docs/使用说明.md`。下文「四层结构」里的 L2 只指辅码 `secondaryCodes`。
 
 ## 编号规则
 
