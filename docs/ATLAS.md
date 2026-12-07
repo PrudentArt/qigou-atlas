@@ -601,7 +601,7 @@ DDC 为图书馆对照，**不替代 A—Z 主码**。书柜签开启「DDC」�
 | Z37 | 创意地图 | 003；006 |
 | Z38 | 文明模拟 | 003；006 |
 
-数据源：`miniprogram/data/atlas-catalog.js`（`CATALOG_MAJORS` / `CATALOG_MINORS` / `CATALOG_LEAVES`）。
+数据源：`scripts/atlas-data/atlas-catalog.js`（`CATALOG_MAJORS` / `CATALOG_MINORS` / `CATALOG_LEAVES`）。
 
 ## 打印版式优先级
 
