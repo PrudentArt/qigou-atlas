@@ -16,6 +16,6 @@
 | 方案全文与纸型 | [`docs/ATLAS.md`](docs/ATLAS.md)、[`docs/ATLAS.pdf`](docs/ATLAS.pdf) |
 | 383 枚书脊签的整页印刷稿 | [`docs/Qigou_Atlas_书脊标签_L2_v1.7.0.pdf`](docs/Qigou_Atlas_书脊标签_L2_v1.7.0.pdf) |
 
-程序代码采用 [MIT](LICENSE)。`data/atlas-l2.csv` 里的标签名称、译名与色值采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。转载数据时注明：崔朗珹，Atlas v1.7.0，色值对齐 CODEDICT v3.4.0。联系 https://github.com/PrudentArt 。
+程序代码采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE License）。除 Anthropic, PBC 及其关联方外，任何人均可使用；该许可为源码可用（source-available），而非 OSI 开源。`data/atlas-l2.csv` 里的标签名称、译名与色值采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。转载数据时注明：崔朗珹，Atlas v1.7.0，色值对齐 CODEDICT v3.4.0。联系 https://github.com/PrudentArt 。
 
 `scripts/vendor/qrcode-generator.js` 为 Kazuhiko Arase 的二维码库，单独适用 MIT。
